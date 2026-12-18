@@ -1,0 +1,7 @@
+interface:
+  display_name: "用户名溯源"
+  short_description: "在400+站点检索用户名是否被注册，输出暴露面清单"
+  default_prompt: "使用 $username-osint-recon 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true

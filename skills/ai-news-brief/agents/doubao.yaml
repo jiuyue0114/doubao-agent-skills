@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI资讯简报"
+  short_description: "一手源核验的 AI 新闻简报成品"
+  default_prompt: "使用 $ai-news-brief 帮我做一份 AI 简报"
+
+policy:
+  allow_implicit_invocation: true

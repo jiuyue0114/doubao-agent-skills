@@ -1,0 +1,7 @@
+interface:
+  display_name: "去AI味改写"
+  short_description: "识别并消除文本里的机器味，改成人写的口吻"
+  default_prompt: "使用 $humanize-writing 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
