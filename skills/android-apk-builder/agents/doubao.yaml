@@ -1,0 +1,7 @@
+interface:
+  display_name: "安卓打包流水线"
+  short_description: "从源码到可安装 APK 的完整构建流程"
+  default_prompt: "使用 $android-apk-builder 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
