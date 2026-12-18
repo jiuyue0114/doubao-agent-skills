@@ -1,0 +1,7 @@
+interface:
+  display_name: "开源热榜速览"
+  short_description: "抓 GitHub 每日/每周热榜，判断真火还是刷榜"
+  default_prompt: "使用 $github-trending 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true

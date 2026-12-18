@@ -1,0 +1,7 @@
+interface:
+  display_name: "股市行情速览"
+  short_description: "A股与美股三大指数的盘面总结"
+  default_prompt: "使用 $market-daily-brief 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
